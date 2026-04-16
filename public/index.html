@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio — Rajv</title>
+  <meta name="description" content="Personal portfolio showcasing projects and skills." />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════════════ LOADER ══ -->
+<div id="loader" class="loader-wrap">
+  <div class="loader-inner">
+    <div class="loader-ring"></div>
+    <span class="loader-text">Loading…</span>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════════ NAVBAR ══ -->
+<nav class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="#" class="nav-logo">
+      <span class="logo-bracket">&lt;</span>Rajkamal<span class="logo-bracket">/&gt;</span>
+    </a>
+    <div class="nav-links">
+      <a href="#about" class="nav-link">About</a>
+      <a href="#projects" class="nav-link">Projects</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </div>
+    <div class="nav-actions">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+        <i class="fa-solid fa-moon" id="themeIcon"></i>
+      </button>
+      <!-- HIDDEN ADMIN DOT -->
+      <span class="admin-dot" id="adminDot" title="Admin"></span>
+    </div>
+  </div>
+</nav>
+
+<!-- ═══════════════════════════════════════════════════ HERO ══ -->
+<section class="hero" id="home">
+  <div class="hero-bg">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+    <div class="grid-overlay"></div>
+  </div>
+  <div class="hero-content">
+    <div class="hero-badge">
+      <span class="badge-dot"></span>
+      <span>Open to opportunities</span>
+    </div>
+    <h1 class="hero-title" id="heroName">Hello, I'm <span class="gradient-text">Rajkamal</span></h1>
+    <p class="hero-sub" id="heroBio">Full-stack developer crafting elegant digital experiences.</p>
+    <div class="hero-cta">
+      <a href="#projects" class="btn btn-primary">
+        <i class="fa-solid fa-rocket"></i> View Projects
+      </a>
+      <a href="#contact" class="btn btn-ghost">
+        <i class="fa-solid fa-paper-plane"></i> Get In Touch
+      </a>
+    </div>
+    <div class="hero-scroll-hint">
+      <i class="fa-solid fa-chevron-down"></i>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════ ABOUT ══ -->
+<section class="section" id="about">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">01 — About</span>
+      <h2 class="section-title">Who Am I</h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-card glass-card">
+        <div class="about-avatar">
+          <div class="avatar-ring">
+            <i class="fa-solid fa-user avatar-icon"></i>
+          </div>
+        </div>
+        <div class="about-info">
+          <h3 id="profileName">Rajkamal</h3>
+          <p class="about-bio" id="profileBio">Full-stack developer crafting elegant digital experiences with modern technologies.</p>
+          <div class="about-meta">
+            <div class="meta-item" id="profileEmailWrap">
+              <i class="fa-solid fa-envelope"></i>
+              <a href="#" id="profileEmail">—</a>
+            </div>
+            <div class="meta-item" id="profilePhoneWrap">
+              <i class="fa-solid fa-phone"></i>
+              <span id="profilePhone">—</span>
+            </div>
+          </div>
+          <div class="about-links">
+            <a href="#" id="profileLinkedin" class="social-link" target="_blank" rel="noopener">
+              <i class="fa-brands fa-linkedin"></i> LinkedIn
+            </a>
+            <a href="#" id="profileGithub" class="social-link" target="_blank" rel="noopener">
+              <i class="fa-brands fa-github"></i> GitHub
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="about-stats">
+        <div class="stat-card glass-card">
+          <span class="stat-num" id="statProjects">0</span>
+          <span class="stat-label">Projects Built</span>
+        </div>
+        <div class="stat-card glass-card">
+          <span class="stat-num">∞</span>
+          <span class="stat-label">Lines of Code</span>
+        </div>
+        <div class="stat-card glass-card">
+          <span class="stat-num">24/7</span>
+          <span class="stat-label">Availability</span>
+        </div>
+        <div class="stat-card glass-card">
+          <span class="stat-num">100%</span>
+          <span class="stat-label">Dedication</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════ PROJECTS ══ -->
+<section class="section section-alt" id="projects">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">02 — Work</span>
+      <h2 class="section-title">Projects</h2>
+    </div>
+
+    <!-- Filter -->
+    <div class="filter-bar" id="filterBar">
+      <button class="filter-btn active" data-cat="all">All</button>
+    </div>
+
+    <!-- Projects grid -->
+    <div class="projects-grid" id="projectsGrid">
+      <div class="projects-empty" id="projectsEmpty">
+        <i class="fa-solid fa-folder-open"></i>
+        <p>No projects yet. Check back soon!</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════ CONTACT ══ -->
+<section class="section" id="contact">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-tag">03 — Contact</span>
+      <h2 class="section-title">Let's Talk</h2>
+    </div>
+    <div class="contact-wrap glass-card">
+      <div class="contact-text">
+        <h3>Have a project in mind?</h3>
+        <p>I'm always open to discussing new opportunities, interesting projects or partnerships.</p>
+      </div>
+      <div class="contact-links">
+        <a href="#" id="contactEmail" class="contact-btn">
+          <i class="fa-solid fa-envelope"></i>
+          <span>Send Email</span>
+          <i class="fa-solid fa-arrow-right"></i>
+        </a>
+        <a href="#" id="contactLinkedin" class="contact-btn" target="_blank" rel="noopener">
+          <i class="fa-brands fa-linkedin"></i>
+          <span>Connect on LinkedIn</span>
+          <i class="fa-solid fa-arrow-right"></i>
+        </a>
+        <a href="#" id="contactGithub" class="contact-btn" target="_blank" rel="noopener">
+          <i class="fa-brands fa-github"></i>
+          <span>Follow on GitHub</span>
+          <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════ FOOTER ══ -->
+<footer class="footer">
+  <div class="container">
+    <p>Built with <i class="fa-solid fa-heart" style="color:var(--accent)"></i> and Firebase · <span id="footerYear"></span></p>
+  </div>
+</footer>
+
+<!-- ═══════════════════════════════════════════════════════════════════
+     MODALS
+═══════════════════════════════════════════════════════════════════ -->
+
+<!-- LOGIN MODAL -->
+<div class="modal-overlay" id="loginModal" role="dialog" aria-modal="true" aria-label="Admin Login">
+  <div class="modal-box modal-sm">
+    <div class="modal-header">
+      <h3><i class="fa-solid fa-lock"></i> Admin Access</h3>
+      <button class="modal-close" id="loginClose" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <div class="modal-body">
+      <div class="form-group">
+        <label class="form-label">Email</label>
+        <input type="email" id="loginEmail" class="form-input" placeholder="admin@email.com" autocomplete="email" />
+      </div>
+      <div class="form-group">
+        <label class="form-label">Password</label>
+        <div class="input-eye-wrap">
+          <input type="password" id="loginPassword" class="form-input" placeholder="••••••••" autocomplete="current-password" />
+          <button type="button" class="eye-toggle" id="eyeToggle" aria-label="Toggle password visibility">
+            <i class="fa-solid fa-eye" id="eyeIcon"></i>
+          </button>
+        </div>
+      </div>
+      <div class="alert alert-error hidden" id="loginError"></div>
+      <button class="btn btn-primary w-full" id="loginBtn">
+        <span id="loginBtnText">Login</span>
+        <i class="fa-solid fa-spinner fa-spin hidden" id="loginSpinner"></i>
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- PROJECT DETAIL MODAL -->
+<div class="modal-overlay" id="projectModal" role="dialog" aria-modal="true" aria-label="Project Details">
+  <div class="modal-box modal-lg">
+    <div class="modal-header">
+      <h3 id="pmName">Project Name</h3>
+      <button class="modal-close" id="projectModalClose" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <div class="modal-body">
+      <div class="pm-screenshots" id="pmScreenshots"></div>
+      <div class="pm-meta">
+        <span class="tag-chip" id="pmCategory"></span>
+        <div class="pm-tags" id="pmTags"></div>
+      </div>
+      <p class="pm-desc" id="pmDesc"></p>
+      <div class="pm-links">
+        <a href="#" id="pmGithub" class="btn btn-ghost" target="_blank" rel="noopener">
+          <i class="fa-brands fa-github"></i> GitHub
+        </a>
+        <a href="#" id="pmLive" class="btn btn-primary" target="_blank" rel="noopener">
+          <i class="fa-solid fa-up-right-from-square"></i> Live Demo
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ADD/EDIT PROJECT MODAL -->
+<div class="modal-overlay" id="projectFormModal" role="dialog" aria-modal="true" aria-label="Project Form">
+  <div class="modal-box modal-lg">
+    <div class="modal-header">
+      <h3 id="pfmTitle">Add Project</h3>
+      <button class="modal-close" id="pfmClose" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <div class="modal-body">
+      <input type="hidden" id="pfmId" />
+      <div class="form-row">
+        <div class="form-group">
+          <label class="form-label">Project Name <span class="req">*</span></label>
+          <input type="text" id="pfmName" class="form-input" placeholder="My Awesome Project" />
+        </div>
+        <div class="form-group">
+          <label class="form-label">Category <span class="req">*</span></label>
+          <input type="text" id="pfmCategory" class="form-input" placeholder="Web, Mobile, AI…" />
+        </div>
+      </div>
+      <div class="form-group">
+        <label class="form-label">Description <span class="req">*</span></label>
+        <textarea id="pfmDesc" class="form-input form-textarea" placeholder="Describe the project, tech used, goals…"></textarea>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label class="form-label">GitHub URL</label>
+          <input type="url" id="pfmGithub" class="form-input" placeholder="https://github.com/…" />
+        </div>
+        <div class="form-group">
+          <label class="form-label">Live URL</label>
+          <input type="url" id="pfmLive" class="form-input" placeholder="https://…" />
+        </div>
+      </div>
+      <div class="form-group">
+        <label class="form-label">Tags <span class="form-hint">(comma-separated)</span></label>
+        <input type="text" id="pfmTags" class="form-input" placeholder="React, Firebase, Node.js" />
+      </div>
+      <div class="form-group">
+        <label class="form-label">Thumbnail Image</label>
+        <input type="file" id="pfmThumbnail" accept="image/*" />
+        <div id="thumbnailPreview" class="thumbnail-preview hidden"></div>
+      </div>
+      <div class="form-group">
+        <label class="form-label">Card Color</label>
+        <input type="color" id="pfmColor" value="#e84a5f" title="Pick accent color for project card" />
+      </div>
+      <div class="alert alert-error hidden" id="pfmError"></div>
+      <div class="upload-progress hidden" id="uploadProgress">
+        <div class="progress-bar" id="progressBar"></div>
+      </div>
+      <div class="alert alert-success hidden" id="pfmSuccess"></div>
+      <div class="form-actions">
+        <button class="btn btn-ghost" id="pfmCancel">Cancel</button>
+        <button class="btn btn-primary" id="pfmSave">
+          <span id="pfmSaveText">Save Project</span>
+          <i class="fa-solid fa-spinner fa-spin hidden" id="pfmSpinner"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- PROFILE EDIT MODAL -->
+<div class="modal-overlay" id="profileModal" role="dialog" aria-modal="true" aria-label="Edit Profile">
+  <div class="modal-box modal-md">
+    <div class="modal-header">
+      <h3><i class="fa-solid fa-pen-to-square"></i> Edit Profile</h3>
+      <button class="modal-close" id="profileModalClose" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <div class="modal-body">
+      <div class="form-row">
+        <div class="form-group">
+          <label class="form-label">Name <span class="req">*</span></label>
+          <input type="text" id="pmeName" class="form-input" placeholder="Your Name" />
+        </div>
+        <div class="form-group">
+          <label class="form-label">Email</label>
+          <input type="email" id="pmeEmail" class="form-input" placeholder="you@email.com" />
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label class="form-label">Phone</label>
+          <input type="tel" id="pmePhone" class="form-input" placeholder="+91 …" />
+        </div>
+        <div class="form-group">
+          <label class="form-label">LinkedIn URL</label>
+          <input type="url" id="pmeLinkedin" class="form-input" placeholder="https://linkedin.com/in/…" />
+        </div>
+      </div>
+      <div class="form-group">
+        <label class="form-label">GitHub URL</label>
+        <input type="url" id="pmeGithub" class="form-input" placeholder="https://github.com/…" />
+      </div>
+      <div class="form-group">
+        <label class="form-label">Bio</label>
+        <textarea id="pmeBio" class="form-input form-textarea" placeholder="Tell the world about yourself…"></textarea>
+      </div>
+      <div class="alert alert-error hidden" id="pmeError"></div>
+      <div class="alert alert-success hidden" id="pmeSuccess"></div>
+      <div class="form-actions">
+        <button class="btn btn-ghost" id="pmeCancel">Cancel</button>
+        <button class="btn btn-primary" id="pmeSave">
+          <span id="pmeSaveText">Save Profile</span>
+          <i class="fa-solid fa-spinner fa-spin hidden" id="pmeSpinner"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- DELETE CONFIRM MODAL -->
+<div class="modal-overlay" id="deleteModal" role="dialog" aria-modal="true" aria-label="Confirm Delete">
+  <div class="modal-box modal-sm">
+    <div class="modal-header">
+      <h3><i class="fa-solid fa-triangle-exclamation" style="color:var(--danger)"></i> Confirm Delete</h3>
+      <button class="modal-close" id="deleteModalClose" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+    </div>
+    <div class="modal-body">
+      <p style="margin-bottom:1.5rem;">Are you sure you want to delete <strong id="deleteProjectName"></strong>? This action cannot be undone.</p>
+      <div class="form-actions">
+        <button class="btn btn-ghost" id="deleteCancelBtn">Cancel</button>
+        <button class="btn btn-danger" id="deleteConfirmBtn">
+          <span id="deleteConfirmText">Delete</span>
+          <i class="fa-solid fa-spinner fa-spin hidden" id="deleteSpinner"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════════════════════════
+     ADMIN PANEL (only visible when logged in)
+═══════════════════════════════════════════════════════════════════ -->
+<div class="admin-panel hidden" id="adminPanel">
+  <div class="admin-topbar">
+    <div class="admin-logo">
+      <i class="fa-solid fa-shield-halved"></i>
+      <span>Admin Panel</span>
+    </div>
+    <div class="admin-actions">
+      <button class="btn btn-sm btn-accent" id="editProfileBtn">
+        <i class="fa-solid fa-user-pen"></i> Edit Profile
+      </button>
+      <button class="btn btn-sm btn-primary" id="addProjectBtn">
+        <i class="fa-solid fa-plus"></i> Add Project
+      </button>
+      <button class="btn btn-sm btn-ghost" id="logoutBtn">
+        <i class="fa-solid fa-right-from-bracket"></i> Logout
+      </button>
+    </div>
+  </div>
+  <div class="admin-table-wrap">
+    <h4 class="admin-table-title">Manage Projects</h4>
+    <div class="admin-table-container">
+      <table class="admin-table" id="adminTable">
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Category</th>
+            <th>Tags</th>
+            <th>Links</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody id="adminTableBody">
+          <tr>
+            <td colspan="5" class="table-empty">No projects yet.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<!-- TOAST -->
+<div class="toast-container" id="toastContainer"></div>
+
+<!-- Firebase SDK (modular, compat layer for ease) -->
+<script type="module" src="app.js"></script>
+</body>
+</html>
